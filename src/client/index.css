@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(2px); }
+  30%, 50%, 70% { transform: translateX(-4px); }
+  40%, 60% { transform: translateX(4px); }
+}
+.shake-effect {
+  animation: shake 0.4s;
+}
+
+@media (orientation: portrait) {
+  .min-h-screen {
+    background-size: cover !important;
+    background-position: center top !important;
+  }
+}
+
+@media (orientation: landscape) {
+  .min-h-screen {
+    background-size: cover !important;
+    background-position: center center !important;
+  }
+}
